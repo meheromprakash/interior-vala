@@ -18,9 +18,12 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "INTERIORVALA | Interior Design Studio in Vadodara",
+  title: "INTERIORVALA | Shape Your Living Space — Vadodara",
   description:
     "Discover thoughtfully designed residential interiors with INTERIORVALA. Explore modern interior design, functional spaces and beautiful home transformations in Vadodara.",
+  icons: {
+    icon: "/logo.png",
+  },
   keywords: [
     "INTERIORVALA",
     "Interior Design Studio",
@@ -32,7 +35,7 @@ export const metadata: Metadata = {
     "Home Renovation",
   ],
   openGraph: {
-    title: "INTERIORVALA | Interior Design Studio in Vadodara",
+    title: "INTERIORVALA | Shape Your Living Space — Vadodara",
     description:
       "Creating Homes That Inspire Living. Thoughtfully designed residential interiors in Vadodara, Gujarat.",
     type: "website",

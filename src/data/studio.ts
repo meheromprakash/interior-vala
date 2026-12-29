@@ -35,13 +35,15 @@ export interface ProcessStep {
 
 export const BRAND = {
   name: "INTERIORVALA",
-  descriptor: "INTERIOR DESIGN STUDIO",
+  descriptor: "SHAPE YOUR LIVING SPACE",
   positioning: "Creating Homes That Inspire Living.",
   philosophy: "Design. Execution. Transformation.",
   location: "Sun Pharma Road, Vadodara, Gujarat, India.",
   shortLocation: "Vadodara, Gujarat",
-  instagramHandle: "@interiorvala_",
-  instagramUrl: "https://www.instagram.com/interiorvala_/",
+  instagramHandle: "@_interiorvala_",
+  instagramUrl: "https://www.instagram.com/_interiorvala_?gwpx=emVsenQ0dHNzdXU1",
+  whatsappDisplay: "+91 7433 908 000",
+  whatsappUrl: "https://wa.me/917433908000",
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
@@ -53,7 +55,7 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const HERO_DATA = {
-  eyebrow: "INTERIOR DESIGN STUDIO · VADODARA",
+  eyebrow: "SHAPE YOUR LIVING SPACE · VADODARA",
   headlineLine1: "Spaces That Feel Like Home.",
   headlineLine2: "Designed To Inspire.",
   supportingText:
@@ -263,7 +265,11 @@ export const CONTACT_DATA = {
   supportingText:
     "Have a space in mind? Let's talk about how we can transform it.",
   primaryCta: {
-    label: "Connect With Us",
+    label: "WhatsApp Business",
+    href: BRAND.whatsappUrl,
+  },
+  secondaryCta: {
+    label: "Follow on Instagram",
     href: BRAND.instagramUrl,
   },
 } as const;

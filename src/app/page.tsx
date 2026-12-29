@@ -1,3 +1,4 @@
+import { IntroLoader } from "@/components/IntroLoader";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
@@ -12,6 +13,7 @@ import { Footer } from "@/components/Footer";
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#F7F5F0] text-[#252821]">
+      <IntroLoader />
       <Navbar />
       <main>
         <Hero />
