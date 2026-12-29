@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { BRAND, NAV_ITEMS } from "@/data/studio";
@@ -68,30 +67,21 @@ export function Navbar() {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 sm:px-10 lg:px-12">
-          {/* Left: Logo + Wordmark + Descriptor */}
+          {/* Left: Wordmark + Descriptor */}
           <a
             href="#home"
-            className="group flex items-center gap-3 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9A8465]"
+            className="group flex flex-col focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9A8465]"
           >
-            <Image
-              src="/logo.png"
-              alt="INTERIORVALA logo"
-              width={40}
-              height={40}
-              className="h-9 w-9 border border-[#9A8465]/40 object-cover sm:h-10 sm:w-10"
-            />
-            <div className="flex flex-col">
-              <span className="font-serif text-xl tracking-[0.22em] font-medium sm:text-2xl">
-                {BRAND.name}
-              </span>
-              <span
-                className={`text-[9px] tracking-[0.28em] uppercase transition-colors duration-300 ${
-                  isScrolled ? "text-[#77766E]" : "text-white/75"
-                }`}
-              >
-                {BRAND.descriptor}
-              </span>
-            </div>
+            <span className="font-serif text-xl tracking-[0.22em] font-medium sm:text-2xl">
+              {BRAND.name}
+            </span>
+            <span
+              className={`text-[9px] tracking-[0.28em] uppercase transition-colors duration-300 ${
+                isScrolled ? "text-[#77766E]" : "text-white/75"
+              }`}
+            >
+              {BRAND.descriptor}
+            </span>
           </a>
 
           {/* Center / Right Navigation */}

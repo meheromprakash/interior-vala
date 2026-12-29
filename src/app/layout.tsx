@@ -21,9 +21,6 @@ export const metadata: Metadata = {
   title: "INTERIORVALA | Shape Your Living Space — Vadodara",
   description:
     "Discover thoughtfully designed residential interiors with INTERIORVALA. Explore modern interior design, functional spaces and beautiful home transformations in Vadodara.",
-  icons: {
-    icon: "/logo.png",
-  },
   keywords: [
     "INTERIORVALA",
     "Interior Design Studio",

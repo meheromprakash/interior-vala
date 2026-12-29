@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { BRAND, HERO_DATA } from "@/data/studio";
 
@@ -137,24 +136,14 @@ export function IntroLoader() {
 
           {/* Center Editorial Reveal */}
           <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center text-center">
-            {/* Brand Logo */}
+            {/* Architectural vertical hairline */}
             <motion.div
-              initial={
-                prefersReducedMotion ? false : { opacity: 0, scale: 0.92 }
-              }
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.1, ease: EASE_LUXURY }}
-              className="mb-6 overflow-hidden border border-[#9A8465]/35"
-            >
-              <Image
-                src="/logo.png"
-                alt="INTERIORVALA — Shape Your Living Space"
-                width={144}
-                height={144}
-                priority
-                className="h-28 w-28 object-cover sm:h-36 sm:w-36"
-              />
-            </motion.div>
+              aria-hidden="true"
+              initial={prefersReducedMotion ? false : { scaleY: 0 }}
+              animate={{ scaleY: 1 }}
+              transition={{ duration: 0.75, delay: 0.05, ease: EASE_LUXURY }}
+              className="mb-7 h-10 w-px origin-top bg-[#9A8465]"
+            />
 
             <div className="overflow-hidden">
               <motion.p
@@ -162,8 +151,8 @@ export function IntroLoader() {
                   prefersReducedMotion ? false : { y: "100%", opacity: 0 }
                 }
                 animate={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.85, delay: 0.22, ease: EASE_LUXURY }}
-                className="font-serif text-3xl font-normal tracking-[0.24em] text-white sm:text-5xl"
+                transition={{ duration: 0.85, delay: 0.18, ease: EASE_LUXURY }}
+                className="font-serif text-4xl font-normal tracking-[0.24em] text-white sm:text-6xl"
               >
                 {BRAND.name}
               </motion.p>
@@ -172,8 +161,8 @@ export function IntroLoader() {
             <motion.p
               initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.75, delay: 0.42, ease: EASE_LUXURY }}
-              className="mt-3 font-serif text-lg italic text-[#EAE6DD]/90 sm:text-2xl"
+              transition={{ duration: 0.75, delay: 0.45, ease: EASE_LUXURY }}
+              className="mt-4 font-serif text-lg italic text-[#EAE6DD]/90 sm:text-2xl"
             >
               {BRAND.positioning}
             </motion.p>

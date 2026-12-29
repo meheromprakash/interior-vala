@@ -1,7 +1,6 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import Image from "next/image";
 import { MessageCircle } from "lucide-react";
 import { BRAND, NAV_ITEMS } from "@/data/studio";
 import { InstagramIcon } from "@/components/InstagramIcon";
@@ -25,23 +24,14 @@ export function Footer() {
           <div className="lg:col-span-5">
             <a
               href="#home"
-              className="inline-flex items-center gap-3.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9A8465]"
+              className="inline-flex flex-col focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9A8465]"
             >
-              <Image
-                src="/logo.png"
-                alt="INTERIORVALA logo"
-                width={48}
-                height={48}
-                className="h-11 w-11 border border-[#9A8465]/40 object-cover sm:h-12 sm:w-12"
-              />
-              <div className="flex flex-col">
-                <span className="font-serif text-2xl tracking-[0.22em] font-medium text-white sm:text-3xl">
-                  {BRAND.name}
-                </span>
-                <span className="mt-1 text-[9px] tracking-[0.28em] uppercase text-[#EAE6DD]/70">
-                  {BRAND.descriptor}
-                </span>
-              </div>
+              <span className="font-serif text-2xl tracking-[0.22em] font-medium text-white sm:text-3xl">
+                {BRAND.name}
+              </span>
+              <span className="mt-1 text-[9px] tracking-[0.28em] uppercase text-[#EAE6DD]/70">
+                {BRAND.descriptor}
+              </span>
             </a>
             <p className="mt-6 max-w-sm font-serif text-xl italic text-[#EAE6DD]/90">
               {BRAND.positioning}
