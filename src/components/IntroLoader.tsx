@@ -128,7 +128,7 @@ export function IntroLoader() {
             initial={prefersReducedMotion ? false : { opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.1, ease: EASE_LUXURY }}
-            className="relative z-10 flex items-center justify-between text-[10px] tracking-[0.28em] uppercase text-[#EAE6DD]/75"
+            className="relative z-10 flex items-center justify-between gap-2 text-[9px] tracking-[0.14em] uppercase text-[#EAE6DD]/75 sm:text-[10px] sm:tracking-[0.28em]"
           >
             <span>{BRAND.shortLocation}</span>
             <span>{BRAND.descriptor}</span>
@@ -152,7 +152,7 @@ export function IntroLoader() {
                 }
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.85, delay: 0.18, ease: EASE_LUXURY }}
-                className="font-serif text-4xl font-normal tracking-[0.24em] text-white sm:text-6xl"
+                className="font-serif text-[1.65rem] font-normal tracking-[0.16em] text-white sm:text-5xl sm:tracking-[0.22em] md:text-6xl md:tracking-[0.24em]"
               >
                 {BRAND.name}
               </motion.p>
@@ -168,7 +168,7 @@ export function IntroLoader() {
             </motion.p>
 
             {/* Minimal Progress Hairline */}
-            <div className="mt-10 w-52 sm:w-64">
+            <div className="mt-10 w-full max-w-[250px] sm:max-w-[290px]">
               <div className="h-px w-full overflow-hidden bg-white/15">
                 <motion.div
                   className="h-full bg-[#9A8465]"
@@ -177,7 +177,7 @@ export function IntroLoader() {
                   transition={{ duration: 0.25, ease: "easeOut" }}
                 />
               </div>
-              <div className="mt-3 flex items-center justify-between text-[10px] tracking-[0.24em] uppercase text-[#EAE6DD]/65">
+              <div className="mt-3 flex items-center justify-between gap-3 text-[9px] tracking-[0.14em] uppercase text-[#EAE6DD]/65 sm:text-[10px] sm:tracking-[0.2em]">
                 <span>{BRAND.philosophy}</span>
                 <span>{progress}%</span>
               </div>
